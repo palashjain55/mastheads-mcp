@@ -1,5 +1,7 @@
 # Mastheads MCP server
 
+[![mcptry](https://mcptry.com/badge/app.mastheads/newsroom)](https://mcptry.com/servers/app.mastheads/newsroom)
+
 Read and write your own AI newsroom over the Model Context Protocol: articles, their sources, the checks they passed, and the editor of record.
 
 This is a remote server. There is nothing to install: it runs at `https://api.mastheads.app/v1/mcp` (streamable HTTP) and any MCP client connects to it with a Mastheads API key. This repository holds the documentation only; the server's code lives with the product.
